@@ -1,0 +1,12 @@
+{
+  "activeRooms": [],
+  "queue": [],
+  "stats": {
+    "totalRooms": 0,
+    "activeRooms": 0,
+    "usersInQueue": 0,
+    "totalMessages": 0,
+    "averageRoomDuration": 0,
+    "autoRemovedFromQueue": 0
+  }
+}

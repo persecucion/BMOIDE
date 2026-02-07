@@ -1,0 +1,33 @@
+{
+  "activeLeaderboards": [
+    [
+      "1463601843102814425",
+      {
+        "channelId": "1353263164057190441",
+        "type": "unified",
+        "limit": 10,
+        "updateInterval": 2,
+        "lastUpdate": "2026-02-02T23:11:20.267Z",
+        "createdAt": "2026-01-21T18:31:11.900Z",
+        "resetTime": "2026-02-04T18:31:41.000Z",
+        "errorCount": 0,
+        "recoveryAttempts": 0,
+        "isRecovering": false
+      }
+    ]
+  ],
+  "resetTime": "2026-02-04T18:31:41.000Z",
+  "winnerMessages": [],
+  "previousWinners": [
+    [
+      "text",
+      "661054985613606912"
+    ],
+    [
+      "voice",
+      "858536289674199090"
+    ]
+  ],
+  "lastResetTime": 1769625101000,
+  "synchronizedUpdateTime": "2026-01-25T22:15:49.682Z"
+}

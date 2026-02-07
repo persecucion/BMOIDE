@@ -1,0 +1,75 @@
+{
+  "titulo": "**<a:1054336298619523072:1370132308497268817> Postulaciones de GW2**",
+  "descripcion": "- -# ¿Te gustaría formar parte del equipo que hace posible esta comunidad? Estamos en busca de personas comprometidas, activas y con ganas de aportar.\n\n__**<a:1369339901275017216:1370130783594872842> Requisitos**__\n\n`-` Tener un micrófono de calidad.\n`-` Mantener una actividad dentro del server.\n`-` Tener la vanity en el perfil o bio. ( .gg/gatitos2 )\n`-` Tener tu MD abierto, si en caso pasa algo ya que se te avisara por ese medio.\n`-` Estar disponible para organizar un evento cada semana en caso de elegir esa opción.",
+  "color": "#FF69B4",
+  "imagen": "https://media.discordapp.net/attachments/1228388605643456616/1370129113012244500/staff.png?ex=681e5fac&is=681d0e2c&hm=a1b159ef135560c5ee861888e9e4fba94a75e15319437b25a919a5268a7fb85d&=&format=webp&quality=lossless",
+  "thumbnail": "https://media.discordapp.net/attachments/1228388605643456616/1370128875291672808/8189-wumpus-ooo.png?ex=681e5f73&is=681d0df3&hm=c1233de49fb4df5c04256e27a250363690eda96a4cb8e9c3c6999851eaaee389&=&format=webp&quality=lossless",
+  "author": "",
+  "authorIcon": "",
+  "footer": "GW2 • Postulaciones",
+  "footerIcon": "",
+  "puestos": [
+    {
+      "nombre": "Quiero ser moderador.",
+      "valor": "moderador",
+      "descripcion": "¡Ingresa al link para aplicar a Moderador!",
+      "emoji": "<:one_1:1257796660688457738>",
+      "link": "https://forms.gle/A7CJdEqBiZyv1HFQ8"
+    },
+    {
+      "nombre": "Podcasters & Eventistas",
+      "valor": "podcaster_eventista",
+      "descripcion": "¡Ingresa al link para aplicar a Podcaster o Eventista!",
+      "emoji": "<:two_2:1257796672088571935>",
+      "link": "https://forms.gle/ukuP4ijx14kgKgBV6"
+    }
+  ],
+  "canalesNotificacion": [],
+  "mensajes": {
+    "aceptado": {
+      "titulo": "✅ Postulación Aceptada",
+      "descripcion": "La postulación de {usuario} ha sido **ACEPTADA** por {staff}.",
+      "color": "#2ECC71"
+    },
+    "rechazado": {
+      "titulo": "❌ Postulación Rechazada",
+      "descripcion": "La postulación de {usuario} ha sido **RECHAZADA** por {staff}.",
+      "color": "#E74C3C"
+    },
+    "recibida": {
+      "titulo": "✅ Postulación Recibida",
+      "descripcion": "Gracias por postularte como **{puesto}** en GW2.\n\nTu solicitud ha sido recibida y será revisada por nuestro equipo lo antes posible. Ten en cuenta que este proceso puede tardar unos días.\n\nTe contactaremos por mensaje directo si tu solicitud avanza a la siguiente fase.",
+      "color": "#2ECC71"
+    },
+    "notificacion": {
+      "titulo": "📝 Nueva Postulación",
+      "descripcion": "El usuario {usuario} se ha postulado para el puesto de **{puesto}**.",
+      "color": "#3498DB"
+    }
+  },
+  "mensajesAceptadoDM": null,
+  "aceptadoDM": {
+    "titulo": "🎉 ¡Felicidades! Has sido aceptado",
+    "descripcion": "¡Hola {usuario}! Tu postulación para el puesto de **{puesto}** en GW2 ha sido **aceptada**. Pronto nos pondremos en contacto contigo para los siguientes pasos. ¡Bienvenido al equipo!",
+    "color": "#2ECC71",
+    "footer": "GW2 • Equipo de Staff",
+    "thumbnail": "https://media.discordapp.net/attachments/1228388605643456616/1370129113012244500/staff.png?ex=681e5fac&is=681d0e2c&hm=a1b159ef135560c5ee861888e9e4fba94a75e15319437b25a919a5268a7fb85d&=&format=webp&quality=lossless"
+  },
+  "botones": {
+    "aceptar": {
+      "label": "Aceptar",
+      "style": "Success",
+      "emoji": "✅"
+    },
+    "rechazar": {
+      "label": "Rechazar",
+      "style": "Danger",
+      "emoji": "❌"
+    },
+    "perfil": {
+      "label": "Ver Perfil",
+      "style": "Primary",
+      "emoji": "👤"
+    }
+  }
+}

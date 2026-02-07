@@ -1,0 +1,14 @@
+{
+  "guilds": {
+    "1196972070253383742": {
+      "enabledChannels": [
+        "1465782979237380156"
+      ],
+      "settings": {
+        "maxContextMessages": 10,
+        "cooldownSeconds": 3,
+        "personality": "friendly"
+      }
+    }
+  }
+}

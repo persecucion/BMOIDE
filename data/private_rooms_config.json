@@ -1,0 +1,74 @@
+{
+  "images": {
+    "main_image": "https://media.discordapp.net/attachments/1372781689448960100/1401780406428106782/6Gw0KaT.jpg?ex=6891853c&is=689033bc&hm=a7127de8574df86423808c1d3a2a1fd21d9d10e9029c3bd95ba80e5fe637b4f4&=&format=webp&width=1315&height=685",
+    "thumbnail": "",
+    "fallback_image": "",
+    "room_image": ""
+  },
+  "emojis": {
+    "start_chat": "💬",
+    "leave_queue": "🚪",
+    "success": "✅",
+    "error": "❌",
+    "warning": "⚠️",
+    "info": "ℹ️",
+    "stats": "📊",
+    "users": "👥",
+    "rooms": "🔒",
+    "time": "⏰",
+    "rules": "📝",
+    "participants": "👥",
+    "created": "⏰",
+    "closed": "🔒"
+  },
+  "colors": {
+    "primary": "#FF6B9D",
+    "success": "#00FF00",
+    "error": "#FF0000",
+    "warning": "#FFA500",
+    "info": "#0099FF",
+    "room_created": "#FF6B9D",
+    "room_closed": "#FFA500"
+  },
+  "texts": {
+    "title": "🔒 GW2 Salas Privadas",
+    "description": "*¡Chatea en privado con otro usuario aleatorio!*\n\nHaz clic en el botón de abajo para ser emparejado con alguien que también esté buscando chatear.",
+    "stats_label": "📊 Estadísticas:",
+    "queue_label": "Usuarios en cola:",
+    "active_rooms_label": "Salas activas:",
+    "footer": "GW2 • Salas Privadas",
+    "start_button": "Iniciar Chat",
+    "leave_button": "Salir de Cola",
+    "room_title": "🔒 Sala Privada Creada",
+    "room_description": "¡Emparejamiento exitoso! {user1} y {user2} han sido conectados en una sala privada.",
+    "participants_label": "👥 Participantes",
+    "created_label": "⏰ Creada",
+    "rules_label": "📝 Reglas",
+    "rules_text": "• Sé respetuoso\n• No compartas información personal\n• La sala se cerrará automáticamente si no hay actividad\n• Disfruta de tu conversación privada",
+    "room_closed_title": "🔒 Sala Cerrada",
+    "room_closed_description": "Esta sala privada ha sido cerrada.\n\n**Razón:** {reason}\n**Duración:** {duration} minutos\n**Mensajes:** {messages}",
+    "thread_name_format": "🔒 Sala {user1} & {user2}"
+  },
+  "settings": {
+    "inactive_timeout": 10,
+    "queue_timeout": 30,
+    "required_role_id": null,
+    "channel_id": null,
+    "channel_names": ["sala", "private", "chat", "privadas"],
+    "max_rooms_per_user": 1,
+    "enable_logging": true,
+    "auto_archive_duration": 60
+  },
+  "messages": {
+    "already_in_room": "Ya estás en una sala privada activa.",
+    "already_in_queue": "Ya estás en la cola de emparejamiento.",
+    "guild_not_found": "Error: Servidor no encontrado.",
+    "user_not_found": "Error: Usuario no encontrado en el servidor.",
+    "insufficient_permissions": "No tienes el rol requerido para usar las salas privadas.",
+    "matched_immediately": "¡Emparejamiento exitoso! Se ha creado una sala privada.",
+    "added_to_queue": "Te has unido a la cola de emparejamiento. Buscando compañero...",
+    "error": "Error al unirse a la cola. Inténtalo de nuevo.",
+    "left_queue": "Has salido de la cola de emparejamiento.",
+    "not_in_queue": "No estabas en la cola de emparejamiento."
+  }
+} 
