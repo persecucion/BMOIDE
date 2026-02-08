@@ -1,5 +1,5 @@
 module.exports = {
-  "token": "MTM1MzU2NDk5MTU3NTU1NjIyOA.GJSnup.-ukgrAAWkF44OXesgwQoAd8sJCFcZvzBdC-hK8",
+  "token": "",
   "prefix": "g!",
   "clientId": "1353564991575556228",
   "guildId": "1196972070253383742",
